@@ -70,11 +70,11 @@ A `bust` is an irrevocable loss and the player's wagers are immediately forfeite
 After a `bust` or a `stand`, play proceeds to the next player clockwise around the table.
 When the last player has finished, the dealer reveals the hole card, and either `stands` or `hits`.
 ##### Tasks
-* Hit: Take another card from the dealer.
-* Stand: Take no more cards and end their turn, also known as "stand pat", "stick", or "stay".
-* Double Down: Double wager, take a single card and finish.
-* Split: If the two cards have the same value, separate them to make two hands.
-* Surrender: Give up a half-bet and retire from the game.
+* **Hit**: Take another card from the dealer.
+* **Stand**: Take no more cards and end their turn, also known as "stand pat", "stick", or "stay".
+* **Double Down**: Double wager, take a single card and finish.
+* **Split**: If the two cards have the same value, separate them to make two hands.
+* **Surrender**: Give up a half-bet and retire from the game.
 
 
 ### Scoring (Match)
