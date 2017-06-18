@@ -29,42 +29,58 @@ A hand is scored by totaling the points of each card. The highest hand is the "b
 
 
 ## Game Phases
-A session starts when you sit down to play blackjack. Within a session many matches may be played. After a session starts, a match will begin with wagering and end with scoring. When a match ends you may play another by remaining seated or end the match by standing up and ending the session.
+A session starts when you sit down to play blackjack. Within a session many matches may be played. 
+After a session starts, a match will begin with wagering and end with scoring. 
+When a match ends you may play another by remaining seated or end the match by standing up and ending the session.
 
 
-### Session Starting
-A game session is starting.
+### Starting (Session)
+Blackjack is starting.
+
+##### Tasks
 * Decide if you really want to play blackjack.
 * Prepare cards and table for starting a game session.
-* Ensure each player is ready for a new game session.
+* Ensure each player is ready for a game session.
 
 
-### Match Wagering
-A game match is wagering.
+### Wagering (Match)
+Blackjack is wagering.
+
+##### Tasks
 * Each player declares the bet they have wagered.
 
 
-### Match Dealing
-A game match is dealing.
-* Shuffle the cards.
+### Dealing (Match)
+Everyone is dealt an initial hand of two cards starting from the dealer's left to their far right (clockwise).
+A single card is dealt to everyone first, followed by another single card.
+The players initial cards will be dealt face up unless playing a single-deck game.
+The dealer's hand receives its first card face up and its second card face down, called the hole card.
+The dealer peeks at but does not reveal the hole card unless it makes the dealer's hand a blackjack.
+
+##### Tasks
+* Shuffle the cards within the deck.
+* Deal a single card to each player's hand.
 * Deal two cards to each player hand.
 
 
-### Match Playing
-A game match is playing.
+### Playing (Match)
+Blackjack is playing.
+##### Tasks
 * Each player will hit for another card until they decide to stand.
 
 
-### Match Scoring
-A game match is scoring.
+### Scoring (Match)
+Blackjack is scoring.
+##### Tasks
 * Each player compares their score to the dealers.
 * The cards in each player's hand is collected back into the deck.
 * Each player's bet is paid.
 * Decide if you will remain seated for another match or end the session.
 
 
-### Session Exiting
-A game session is exiting.
+### Exiting (Session)
+Blackjack is exiting.
+##### Tasks
 * Prepare cards and table for exiting a game session.
 * Clear the session of all players.
 
