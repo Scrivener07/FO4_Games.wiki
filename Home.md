@@ -36,7 +36,6 @@ When a match ends you may play another by remaining seated or end the match by s
 
 ### Starting (Session)
 Blackjack is starting.
-
 ##### Tasks
 * Decide if you really want to play blackjack.
 * Prepare cards and table for starting a game session.
@@ -45,7 +44,6 @@ Blackjack is starting.
 
 ### Wagering (Match)
 Blackjack is wagering.
-
 ##### Tasks
 * Each player declares the bet they have wagered.
 
@@ -56,11 +54,11 @@ A single card is dealt to everyone first, followed by another single card.
 The players initial cards will be dealt face up unless playing a single-deck game.
 The dealer's hand receives its first card face up and its second card face down, called the hole card.
 The dealer peeks at but does not reveal the hole card unless it makes the dealer's hand a blackjack.
-
 ##### Tasks
 * Shuffle the cards within the deck.
-* Deal a single card to each player's hand.
-* Deal two cards to each player hand.
+* Deal a single card to everyone's hand.
+* Deal a single card to everyone's hand, again.
+* Dealer declares if they have a blackjack or not.
 
 
 ### Playing (Match)
