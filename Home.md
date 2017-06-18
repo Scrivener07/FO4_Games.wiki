@@ -22,7 +22,7 @@ A session starts when you sit down to play blackjack. Within a session many matc
 ### Starting
 A game session is starting.
 * Decide if you really want to play blackjack.
-* Prepare cards and table for a new game session.
+* Prepare cards and table for starting a game session.
 * Ensure each player is ready for a new game session.
 
 
@@ -44,10 +44,14 @@ A game match is playing.
 
 ### Match Scoring
 A game match is scoring.
+* Each player compares their score to the dealers.
+* The cards in each player's hand is collected back into the deck.
+* Each player's bet is paid.
+* Decide if you will remain seated for another match or end the session.
 
 
 ### Session Exiting
 A game session is exiting.
-
+* Prepare cards and table for exiting a game session.
 
 
