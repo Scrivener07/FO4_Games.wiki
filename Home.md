@@ -53,5 +53,5 @@ A game match is scoring.
 ### Session Exiting
 A game session is exiting.
 * Prepare cards and table for exiting a game session.
-
+* Clear the session of all players.
 
