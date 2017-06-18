@@ -19,14 +19,14 @@ A hand is scored by totalling the points of each card. The highest hand is the "
 A session starts when you sit down to play blackjack. Within a session many matches may be played. After a session starts, a match will begin with wagering and end with scoring. When a match ends you may play another by remaining seated or end the match by standing up and ending the session.
 
 
-### Starting
+### Session Starting
 A game session is starting.
 * Decide if you really want to play blackjack.
 * Prepare cards and table for starting a game session.
 * Ensure each player is ready for a new game session.
 
 
-### Session Wagering
+### Match Wagering
 A game match is wagering.
 * Each player declares the bet they have wagered.
 
