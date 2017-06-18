@@ -3,7 +3,17 @@ Welcome to the Fallout 4 Gambling wiki!
 # Blackjack
 Get closer to twenty one than the dealer, without going over.
 
-A hand is scored by totalling the points of each card. The highest hand is the "blackjack", consisting of an Ace and any 10 point card. This two card hand outranks all other 21 point hands.
+## Rules
+The objective of blackjack is to beat the dealer. In order to beat the dealer a player's hand must outscore the dealer's hand without busting, or have the dealer bust themselves.
+
+#### Highlights
+* Blackjack may be played with one to eight decks of 52-card decks.
+* The score of a hand is the sum of each card's point value.
+* A two card hand equal to 21 is a `Blackjack`.
+* A hand greater than 21 is a `Bust`.
+
+### Scoring
+A hand is scored by totaling the points of each card. The highest hand is the "blackjack", consisting of an Ace and any 10 point card. This two card hand outranks all other 21 point hands.
 
 | Card  | Points   |
 |-------|----------|
