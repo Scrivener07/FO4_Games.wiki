@@ -39,6 +39,7 @@ A game match is dealing.
 
 ### Match Playing
 A game match is playing.
+* Each player will hit for another card until they decide to stand.
 
 
 ### Match Scoring
