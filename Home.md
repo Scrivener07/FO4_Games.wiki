@@ -62,19 +62,24 @@ The dealer peeks at but does not reveal the hole card unless it makes the dealer
 
 
 ### Playing (Match)
-On their turn, players must choose whether to `hit`, `stand`, `double`, `split` or `surrender`.
-##### Decisions
-After receiving an initial two cards, the player has up to four standard options: `hit`, `stand`, `double down`, or `split`. Some games give the player a fifth option, `surrender`. Each option has a corresponding hand signal.
+After receiving an initial two cards, players must choose whether to `hit`, `stand`, `double`, `split` or `surrender`.
+Each option has a corresponding hand signal.
+Every player may `hit` as many times as desired so long as the point total is not above 20.
+Upon reaching 21 (including soft 21), the hand is normally required to `stand`.
+A `bust` is an irrevocable loss and the player's wagers are immediately forfeited to the house.
+After a `bust` or a `stand`, play proceeds to the next player clockwise around the table.
+When the last player has finished, the dealer reveals the hole card, and either `stands` or `hits`.
+##### Tasks
 * Hit: Take another card from the dealer.
 * Stand: Take no more cards and end their turn, also known as "stand pat", "stick", or "stay".
-* Double down:Double wager, take a single card and finish.
+* Double Down: Double wager, take a single card and finish.
 * Split: If the two cards have the same value, separate them to make two hands.
 * Surrender: Give up a half-bet and retire from the game.
-##### Tasks
-* Each player will hit for another card until they decide to stand.
+
 
 ### Scoring (Match)
-Blackjack is scoring.
+When the outcome of the dealer's hand is established, any hands with bets remaining on the table are resolved in counterclockwise order.
+Bets on losing hands are forfeited, the bet on a push is left on the table, and winners are paid out.
 ##### Tasks
 * Each player compares their score to the dealers.
 * The cards in each player's hand is collected back into the deck.
