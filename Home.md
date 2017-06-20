@@ -14,6 +14,7 @@ The objective of blackjack is to beat the dealer. In order to beat the dealer a 
 * The score of a hand is the sum of each card's point value.
 * A two card hand equal to 21 is a `Blackjack`.
 * A hand greater than 21 is a `Bust`.
+* If the dealer and the player both exceed 21, or `bust`, the dealer wins.
 
 ### Scoring
 A hand is scored by totaling the points of each card. The highest hand is the "blackjack", consisting of an Ace and any 10 point card. This two card hand outranks all other 21 point hands.
