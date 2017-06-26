@@ -2,7 +2,11 @@ Welcome to the Fallout 4 Gambling wiki!
 
 # Items
 ### Barstool Games Weekly Magazine
-You are now able to build a Blackjack table at settlements.
+Upon reading this magazine, you will be able to build a Blackjack gaming table at settlements.
+
+### Deck of Cards
+A miscellaneous item representing a deck of playing cards. 
+This is used as a component required to build a Blackjack gaming table.
 
 # Workshop
 ### Blackjack Gaming Table
