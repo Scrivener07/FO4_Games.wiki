@@ -1,5 +1,13 @@
 Welcome to the Fallout 4 Gambling wiki!
 
+# Items
+### Barstool Games Weekly Magazine
+You are now able to build a Blackjack table at settlements.
+
+# Workshop
+### Blackjack Gaming Table
+Activate this table to play a game of Blackjack.
+
 # Blackjack
 _Get closer to twenty one than the dealer, without going over._
 
