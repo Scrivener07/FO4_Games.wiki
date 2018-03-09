@@ -1,16 +1,21 @@
 Welcome to the Fallout 4 Gambling wiki!
 
 # Items
-### Barstool Games Weekly Magazine
-Upon reading this magazine, you will be able to build a Blackjack gaming table at settlements.
-You can find this magazine on top of the Sanctuary workbench.
+These are the items this mods contributes to Fallout 4.
 
 ### Deck of Cards
 [[/images/CardDeck.png|Deck of Cards]]
-
 A miscellaneous item representing a deck of playing cards.
 This is used as a component required to build a Blackjack gaming table.
 These cards can be purchased at the Diamond City, Colonial Taphouse.
+
+### Blackjack Pamphlet
+[[/images/BlackjackNote01.png|Blackjack Pamphlet]]
+This note explains the rules of Blackjack which can be purchased from some NPCs.
+
+### Barstool Games Weekly Magazine
+Upon reading this magazine, you will be able to build a Blackjack gaming table at settlements.
+You can find this magazine on top of the Sanctuary workbench.
 
 # Workshop
 ### Blackjack Gaming Table
