@@ -15,6 +15,7 @@ This note explains the rules of Blackjack which can be purchased from some NPCs.
 
 ### Barstool Games Weekly Magazine
 [[/images/BlackjackMagazine01.png|Barstool Games Weekly]]
+![](https://user-images.githubusercontent.com/28495967/35232393-f7d3408c-ff60-11e7-9ea8-a01d910686e5.JPG)
 Upon reading this magazine, you will be able to build a Blackjack gaming table at settlements.
 You can find this magazine in the Concord Speakeasy, on the countertop.
 
