@@ -16,7 +16,7 @@ This note explains the rules of Blackjack which can be purchased from some NPCs.
 ### Barstool Games Weekly Magazine
 [[/images/BlackjackMagazine01.png|Barstool Games Weekly]]
 Upon reading this magazine, you will be able to build a Blackjack gaming table at settlements.
-You can find this magazine on top of the Sanctuary workbench.
+You can find this magazine in the Concord Speakeasy, on the countertop.
 
 # Workshop
 ### Blackjack Gaming Table
@@ -26,7 +26,6 @@ Activate this table to play a game of Blackjack.
 _Get closer to twenty one than the dealer, without going over._
 
 The origin of Blackjack has no clear consensus among researchers to this day. Some say it may have originated in France around 1700 as a casino game called Vingt-et-Un, which translates to twenty-one. The game of Vingt-et-Un is similar to other French card games of the time such as Chemin de Fer or Ferme.
-
 
 ## Rules
 The objective of blackjack is to beat the dealer. In order to beat the dealer a player's hand must outscore the dealer's hand without busting, or have the dealer bust themselves.
