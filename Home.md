@@ -6,7 +6,9 @@ Upon reading this magazine, you will be able to build a Blackjack gaming table a
 You can find this magazine on top of the Sanctuary workbench.
 
 ### Deck of Cards
-A miscellaneous item representing a deck of playing cards. 
+[[/images/CardDeck.png|Deck of Cards]]
+
+A miscellaneous item representing a deck of playing cards.
 This is used as a component required to build a Blackjack gaming table.
 These cards can be purchased at the Diamond City, Colonial Taphouse.
 
@@ -44,8 +46,8 @@ A hand is scored by totaling the points of each card. The highest hand is the "b
 
 
 ## Game Phases
-A session starts when you sit down to play blackjack. Within a session many matches may be played. 
-After a session starts, a match will begin with wagering and end with scoring. 
+A session starts when you sit down to play blackjack. Within a session many matches may be played.
+After a session starts, a match will begin with wagering and end with scoring.
 When a match ends you may play another by remaining seated or end the match by standing up and ending the session.
 
 
