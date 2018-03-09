@@ -14,6 +14,7 @@ These cards can be purchased at the Diamond City, Colonial Taphouse.
 This note explains the rules of Blackjack which can be purchased from some NPCs.
 
 ### Barstool Games Weekly Magazine
+[[/images/BlackjackMagazine01.png|Barstool Games Weekly]]
 Upon reading this magazine, you will be able to build a Blackjack gaming table at settlements.
 You can find this magazine on top of the Sanctuary workbench.
 
